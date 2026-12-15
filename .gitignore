@@ -66,3 +66,6 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# PDF manual made locally (docs tools/make-pdf.mjs)
+/docs/vscpl2drv-ikea-dirigera.pdf
