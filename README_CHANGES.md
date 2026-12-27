@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- vscp library b77097bc: VSCP event dates read from JSON and XML were one month late, and the legacy JSON key `vscpObId` is read
 - Docs: install with apt from the VSCP apt repository, https://apt.vscp.org
 - Builds on Windows: Winsock headers instead of arpa/inet.h and netdb.h, _access instead of access, ws2_32 linked
 - Build against the latest vscp master (d75d4f5c6)
