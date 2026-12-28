@@ -6,6 +6,8 @@
 [![Raspberry Pi 32-bit build](https://github.com/grodansparadis/vscpl2drv-ikea-dirigera/actions/workflows/raspberry-pi-32-build-status.yml/badge.svg)](https://github.com/grodansparadis/vscpl2drv-ikea-dirigera/actions/workflows/raspberry-pi-32-build-status.yml)
 [![Raspberry Pi 64-bit build](https://github.com/grodansparadis/vscpl2drv-ikea-dirigera/actions/workflows/raspberry-pi-64-build-status.yml/badge.svg)](https://github.com/grodansparadis/vscpl2drv-ikea-dirigera/actions/workflows/raspberry-pi-64-build-status.yml)
 
+**Documentation:** <https://grodansparadis.github.io/vscpl2drv-ikea-dirigera/>
+
 A VSCP level II driver that lets the [VSCP daemon](https://github.com/grodansparadis/vscp)
 interact with Matter/Zigbee devices connected to an IKEA Dirigera hub.
 
