@@ -2,7 +2,7 @@
 #
 # Test application for the vscpl2drv-ikea-dirigera driver.
 #
-# Copyright (C) 2000-2026 Ake Hedman and contributors,
+# Copyright (C) 2000-2027 Ake Hedman and contributors,
 # the VSCP project <info@vscp.org>
 #
 # Licensed under the MIT license. See the LICENSE file in the project root.
